@@ -187,7 +187,7 @@ h1, h2, h3, h4 {
 
 .logo-img {
     height: 42px;
-    width: auto;
+    width: 32px; /* Explicit width prevents Safari collapsing bug */
     object-fit: contain;
 }
 
@@ -467,6 +467,8 @@ h1, h2, h3, h4 {
     border-radius: 12px;
     box-shadow: 0 10px 25px rgba(0, 0, 0, 0.4);
     border: 1px solid var(--glass-border);
+    -webkit-transform: translateZ(0);
+    transform: translateZ(0); /* Safari clip bug fix */
 }
 
 .video-container iframe {
@@ -651,6 +653,11 @@ h1, h2, h3, h4 {
     transition: var(--transition-fast);
 }
 
+input.form-control {
+    -webkit-appearance: none;
+    appearance: none;
+}
+
 .form-control:focus {
     border-color: var(--primary-blue);
     background: rgba(255, 255, 255, 0.08);
@@ -659,6 +666,14 @@ h1, h2, h3, h4 {
 
 select.form-control {
     cursor: pointer;
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    appearance: none;
+    background-image: url("data:image/svg+xml;charset=UTF-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%239ba0aa' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='6 9 12 15 18 9'%3E%3C/polyline%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: right 1.2rem center;
+    background-size: 0.9em;
+    padding-right: 2.5rem;
 }
 
 /* Period toggle group */
@@ -785,7 +800,10 @@ select.form-control {
     border-radius: 12px;
     overflow: hidden;
     aspect-ratio: 4/3;
+    min-height: 200px; /* Safari and grid fallback */
     cursor: pointer;
+    -webkit-transform: translateZ(0);
+    transform: translateZ(0); /* Safari clip bug fix */
 }
 
 .galeria-img {
@@ -868,12 +886,17 @@ select.form-control {
     display: flex;
     flex-direction: column;
     border-radius: 16px;
+    -webkit-transform: translateZ(0);
+    transform: translateZ(0); /* Safari clip bug fix */
 }
 
 .equipo-img-wrapper {
     width: 100%;
     aspect-ratio: 16/10;
+    min-height: 250px; /* Safari and grid fallback */
     overflow: hidden;
+    -webkit-transform: translateZ(0);
+    transform: translateZ(0); /* Safari clip bug fix */
 }
 
 .equipo-img {
@@ -1069,7 +1092,7 @@ select.form-control {
 
 .footer-logo {
     height: 50px;
-    width: auto;
+    width: 39px; /* Explicit width prevents Safari collapsing bug */
     object-fit: contain;
     align-self: flex-start;
 }
@@ -1178,7 +1201,7 @@ select.form-control {
         top: 80px;
         left: -100%;
         width: 100%;
-        height: calc(100vh - 80px);
+        height: calc(100dvh - 80px); /* Dynamic Viewport Height for iOS Safari */
         background: rgba(18, 18, 20, 0.95);
         backdrop-filter: blur(16px);
         -webkit-backdrop-filter: blur(16px);
