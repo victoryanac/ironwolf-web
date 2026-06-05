@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gimnasio Iron Wolf - Fuerza y Nutrición en La Cisterna</title>
+    <meta name="description" content="Descubre el Gimnasio Iron Wolf en La Cisterna. Un espacio familiar con equipamiento de alta calidad, entrenamientos personalizados y asesoría nutricional experta.">
+    <!-- Google Fonts: Outfit & Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Header / Navbar -->
+    <header class="navbar">
+        <div class="nav-container">
+            <a href="#" class="nav-logo">
+                <img src="assets/logos/fetchedLogo11435457541354705895.png" alt="Iron Wolf Logo" class="logo-img">
+                <span class="logo-text">IRON <span class="highlight">WOLF</span></span>
+            </a>
+            
+            <button class="nav-toggle" id="navToggle" aria-label="Abrir menú">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+
+            <nav class="nav-menu" id="navMenu">
+                <a href="#inicio" class="nav-link active">Inicio</a>
+                <a href="#nosotros" class="nav-link">Nosotros</a>
+                <a href="#planes" class="nav-link">Planes</a>
+                <a href="#calculadora" class="nav-link">Inscripción</a>
+                <a href="#equipo" class="nav-link">Equipo</a>
+                <a href="#contacto" class="nav-link">Contacto</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="inicio" class="hero" style="background-image: linear-gradient(to bottom, rgba(32, 33, 36, 0.7), rgba(32, 33, 36, 0.95)), url('assets/images/hero_gym.png');">
+        <div class="hero-content container">
+            <span class="hero-badge"><i class="fa-solid fa-dumbbell"></i> El templo de tu disciplina</span>
+            <h1 class="hero-title">CONQUISTA TUS <span class="gradient-text-blue">LÍMITES</span></h1>
+            <p class="hero-subtitle">Gimnasio tradicional con maquinaria de alto nivel, asesoría personalizada y nutrición científica. Tu mejor versión comienza aquí.</p>
+            <div class="hero-actions">
+                <a href="#planes" class="btn btn-primary btn-blue">Ver Planes</a>
+                <a href="#calculadora" class="btn btn-secondary">Pre-inscribirme <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+        </div>
+        <div class="hero-glow-orange"></div>
+        <div class="hero-glow-magenta"></div>
+    </section>
+
+    <!-- Nosotros / Diferenciación -->
+    <section id="nosotros" class="nosotros section-padding">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">¿Por qué Iron Wolf?</span>
+                <h2 class="section-title">Nuestra Filosofía</h2>
+                <div class="title-line"></div>
+            </div>
+
+            <div class="nosotros-grid">
+                <div class="nosotros-card glass">
+                    <div class="card-icon"><i class="fa-solid fa-shield-halved"></i></div>
+                    <h3>Espacio Seguro</h3>
+                    <p>Un ambiente familiar, libre de distracciones y enfocado completamente en tu seguridad y progreso diario.</p>
+                </div>
+                <div class="nosotros-card glass">
+                    <div class="card-icon"><i class="fa-solid fa-circle-check"></i></div>
+                    <h3>Maquinaria de Alta Gama</h3>
+                    <p>Contamos con equipamiento de primer nivel diseñado ergonómicamente para un estímulo muscular óptimo.</p>
+                </div>
+                <div class="nosotros-card glass">
+                    <div class="card-icon"><i class="fa-solid fa-users"></i></div>
+                    <h3>Atención Familiar</h3>
+                    <p>Gestionado por sus propios dueños. Te sentirás en casa con un equipo cercano que realmente se preocupa por tus metas.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Video Promocional -->
+    <section class="video-promo section-padding">
+        <div class="container">
+            <div class="video-wrapper glass">
+                <div class="video-info">
+                    <span class="badge-accent">Video Oficial</span>
+                    <h2>Conoce las Instalaciones</h2>
+                    <p>Un recorrido rápido para que experimentes la energía y la calidad de nuestras máquinas antes de tu primera sesión.</p>
+                </div>
+                <div class="video-container">
+                    <!-- Embedded YouTube video from files -->
+                    <iframe src="https://www.youtube.com/embed/p_PHt8xVgkk" title="Iron Wolf Promo Video" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Planes Section -->
+    <section id="planes" class="planes section-padding">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Elige tu camino</span>
+                <h2 class="section-title">Planes de Servicio</h2>
+                <div class="title-line"></div>
+            </div>
+
+            <div class="planes-grid">
+                <!-- Plan 3: Libre Acceso -->
+                <div class="plan-card glass hover-lift" data-plan="libre">
+                    <div class="plan-header">
+                        <h3>Libre Acceso</h3>
+                        <div class="plan-price">$35.000<span class="period">/ mes</span></div>
+                        <p class="plan-desc">Autosuficiencia y foco individual.</p>
+                    </div>
+                    <div class="plan-features">
+                        <ul>
+                            <li><i class="fa-solid fa-check text-blue"></i> Acceso ilimitado a máquinas</li>
+                            <li><i class="fa-solid fa-check text-blue"></i> Infraestructura de alta calidad</li>
+                            <li><i class="fa-solid fa-xmark text-muted"></i> Sin rutinas de entrenamiento</li>
+                            <li><i class="fa-solid fa-xmark text-muted"></i> Sin asesoría nutricional</li>
+                        </ul>
+                    </div>
+                    <div class="plan-footer">
+                        <span class="plan-matricula">+ $15.000 Matrícula anual</span>
+                        <a href="#calculadora" class="btn btn-secondary select-plan-btn" data-plan-id="libre">Seleccionar</a>
+                    </div>
+                </div>
+
+                <!-- Plan 1: High Performance (Destacado) -->
+                <div class="plan-card glass highlighted hover-lift" data-plan="high">
+                    <div class="popular-badge">MÁXIMA GUÍA</div>
+                    <div class="plan-header">
+                        <h3>High Performance</h3>
+                        <div class="plan-price">$85.000<span class="period">/ mes</span></div>
+                        <p class="plan-desc">Acompañamiento técnico y corrección continua.</p>
+                    </div>
+                    <div class="plan-features">
+                        <ul>
+                            <li><i class="fa-solid fa-check text-magenta"></i> Grupos reducidos (máx. 5 por sesión)</li>
+                            <li><i class="fa-solid fa-check text-magenta"></i> Monitoreo estricto del coach</li>
+                            <li><i class="fa-solid fa-check text-magenta"></i> Corrección técnica en tiempo real</li>
+                            <li><i class="fa-solid fa-check text-magenta"></i> <strong>Servicio de Nutrición</strong> incluido</li>
+                            <li><i class="fa-solid fa-check text-magenta"></i> Motivación grupal al máximo</li>
+                        </ul>
+                    </div>
+                    <div class="plan-footer">
+                        <span class="plan-matricula">+ $15.000 Matrícula anual</span>
+                        <a href="#calculadora" class="btn btn-primary btn-magenta select-plan-btn" data-plan-id="high">Seleccionar</a>
+                    </div>
+                </div>
+
+                <!-- Plan 2: Iron Wolf -->
+                <div class="plan-card glass hover-lift" data-plan="wolf">
+                    <div class="plan-header">
+                        <h3>Plan Iron Wolf</h3>
+                        <div class="plan-price">$50.000<span class="period">/ mes</span></div>
+                        <p class="plan-desc">"Te entregamos el mapa, tú conquistas".</p>
+                    </div>
+                    <div class="plan-features">
+                        <ul>
+                            <li><i class="fa-solid fa-check text-blue"></i> Evaluación inicial con el coach</li>
+                            <li><i class="fa-solid fa-check text-blue"></i> Rutina de entrenamiento adaptada</li>
+                            <li><i class="fa-solid fa-check text-blue"></i> <strong>Plan de Nutrición</strong> incluido</li>
+                            <li><i class="fa-solid fa-check text-blue"></i> Ejecución autónoma (sin tutor presencial)</li>
+                        </ul>
+                    </div>
+                    <div class="plan-footer">
+                        <span class="plan-matricula">+ $15.000 Matrícula anual</span>
+                        <a href="#calculadora" class="btn btn-secondary select-plan-btn" data-plan-id="wolf">Seleccionar</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Calculadora e Inscripción Integrada -->
+    <section id="calculadora" class="onboarding-section section-padding">
+        <div class="container">
+            <div class="onboarding-grid">
+                <!-- Calculadora de Costos -->
+                <div class="calc-box glass">
+                    <h3><i class="fa-solid fa-calculator text-blue"></i> Simulador de Membresía</h3>
+                    <p class="desc">Calcula el total a pagar y personaliza tu inscripción.</p>
+                    
+                    <div class="form-group">
+                        <label for="calcPlan">Selecciona tu Plan:</label>
+                        <select id="calcPlan" class="form-control">
+                            <option value="libre" data-price="35000">Libre Acceso ($35.000/mes)</option>
+                            <option value="high" data-price="85000" selected>High Performance ($85.000/mes)</option>
+                            <option value="wolf" data-price="50000">Iron Wolf ($50.000/mes)</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Periodo de inscripción:</label>
+                        <div class="period-toggle-group">
+                            <button type="button" class="period-btn active" data-months="1">1 Mes</button>
+                            <button type="button" class="period-btn" data-months="3">3 Meses <span class="discount">-5%</span></button>
+                            <button type="button" class="period-btn" data-months="6">6 Meses <span class="discount">-10%</span></button>
+                            <button type="button" class="period-btn" data-months="12">12 Meses <span class="discount">-15%</span></button>
+                        </div>
+                    </div>
+
+                    <div class="calc-results">
+                        <div class="result-row">
+                            <span>Mensualidad:</span>
+                            <span id="resMensualidad">$85.000</span>
+                        </div>
+                        <div class="result-row">
+                            <span>Matrícula Anual:</span>
+                            <span id="resMatricula">$15.000</span>
+                        </div>
+                        <div class="result-row discount-row hidden" id="discountRow">
+                            <span>Descuento de Periodo:</span>
+                            <span id="resDescuento">-$0</span>
+                        </div>
+                        <hr class="calc-divider">
+                        <div class="result-row total-row">
+                            <span>Total primer pago:</span>
+                            <span id="resTotal" class="gradient-text-blue">$100.000</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Formulario de Pre-inscripción WhatsApp -->
+                <div class="form-box glass">
+                    <h3><i class="fa-solid fa-file-signature text-magenta"></i> Registro de Pre-Inscripción</h3>
+                    <p class="desc">Completa tus datos para pre-inscribirte e iniciar de forma ágil por WhatsApp.</p>
+                    
+                    <form id="preInscripcionForm">
+                        <div class="form-group">
+                            <label for="formNombre">Nombre Completo:</label>
+                            <input type="text" id="formNombre" class="form-control" placeholder="Ej. Juan Pérez" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="formEmail">Correo Electrónico:</label>
+                            <input type="email" id="formEmail" class="form-control" placeholder="ejemplo@correo.com" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="formTelefono">Número de WhatsApp (Opcional):</label>
+                            <input type="tel" id="formTelefono" class="form-control" placeholder="Ej. +56912345678">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="formObjetivo">Tu Objetivo Principal:</label>
+                            <select id="formObjetivo" class="form-control">
+                                <option value="Perder grasa / Recomposición">Perder grasa / Recomposición corporal</option>
+                                <option value="Ganancia de masa muscular">Ganancia de masa muscular / Fuerza</option>
+                                <option value="Salud / Acondicionamiento físico">Salud y bienestar general</option>
+                                <option value="Culturismo / Competición">Culturismo / Alto Rendimiento</option>
+                            </select>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary btn-magenta w-100">
+                            Iniciar Pre-Inscripción vía WhatsApp <i class="fa-brands fa-whatsapp"></i>
+                        </button>
+                    </form>
+                    <p class="form-disclaimer"><i class="fa-solid fa-lock"></i> No procesamos pagos en línea directos. Tu registro abre un chat directo para agendar tu primera visita.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Galería (Placeholders estilizados y listos para swap) -->
+    <section class="galeria section-padding">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Nuestras Máquinas</span>
+                <h2 class="section-title">Galería del Gimnasio</h2>
+                <div class="title-line"></div>
+                <p class="section-subtitle">Visualiza la calidad y ergonomía de nuestro equipamiento.</p>
+            </div>
+
+            <div class="galeria-grid">
+                <div class="galeria-item glass">
+                    <img src="assets/images/hero_gym.png" alt="Instalaciones Iron Wolf" class="galeria-img">
+                    <div class="galeria-overlay">
+                        <h4>Zona de Fuerza</h4>
+                        <p>Jaulas de sentadillas y equipamiento pesado.</p>
+                    </div>
+                </div>
+                <div class="galeria-item glass">
+                    <div class="placeholder-gallery-img">
+                        <i class="fa-solid fa-dumbbell"></i>
+                        <span>Zona de Mancuernas</span>
+                    </div>
+                    <div class="galeria-overlay">
+                        <h4>Pesos Libres</h4>
+                        <p>Mancuernas de alta calidad con agarre ergonómico.</p>
+                    </div>
+                </div>
+                <div class="galeria-item glass">
+                    <div class="placeholder-gallery-img">
+                        <i class="fa-solid fa-circle-nodes"></i>
+                        <span>Maquinaria de Poleas</span>
+                    </div>
+                    <div class="galeria-overlay">
+                        <h4>Estaciones Multiuso</h4>
+                        <p>Poleas ajustables para un entrenamiento de aislamiento.</p>
+                    </div>
+                </div>
+                <div class="galeria-item glass">
+                    <div class="placeholder-gallery-img">
+                        <i class="fa-solid fa-heart-pulse"></i>
+                        <span>Zona de Cardio</span>
+                    </div>
+                    <div class="galeria-overlay">
+                        <h4>Acondicionamiento</h4>
+                        <p>Caminadoras y elípticas de última generación.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Equipo/Coaches Section -->
+    <section id="equipo" class="equipo section-padding">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Staff Técnico</span>
+                <h2 class="section-title">Nuestros Expertos</h2>
+                <div class="title-line"></div>
+            </div>
+
+            <div class="equipo-grid">
+                <!-- Steven & Tatiana -->
+                <div class="equipo-card glass hover-lift">
+                    <div class="equipo-img-wrapper">
+                        <img src="assets/images/coach_steven_tatiana.png" alt="Steven Moreno y Tatiana" class="equipo-img">
+                    </div>
+                    <div class="equipo-info">
+                        <h3>Steven Moreno y Tatiana</h3>
+                        <span class="cargo">Coaches de Culturismo y Fuerza</span>
+                        <p>Especialistas en biomecánica, entrenamiento pesado y corrección técnica continua para evitar lesiones y optimizar el crecimiento muscular.</p>
+                    </div>
+                </div>
+
+                <!-- Victor Yanac -->
+                <div class="equipo-card glass hover-lift">
+                    <div class="equipo-img-wrapper">
+                        <img src="assets/images/coach_victor.png" alt="Victor Yanac" class="equipo-img">
+                    </div>
+                    <div class="equipo-info">
+                        <h3>Victor Yanac</h3>
+                        <span class="cargo">Nutricionista Deportivo / IT & Sistemas</span>
+                        <p>MSc en Ciencias del Deporte y Antropometrista Certificado ISAK 2. Diseña planes nutricionales estructurados con base científica para lograr recomposición física efectiva.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contacto, Ubicación y Horarios -->
+    <section id="contacto" class="contacto section-padding">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Visítanos</span>
+                <h2 class="section-title">Horarios y Ubicación</h2>
+                <div class="title-line"></div>
+            </div>
+
+            <div class="contacto-grid">
+                <!-- Horarios Interactivos -->
+                <div class="contacto-info glass">
+                    <h3>Horario de Atención</h3>
+                    
+                    <div class="status-indicator-wrapper">
+                        <div id="statusIndicator" class="status-indicator closed">
+                            <span class="status-dot"></span>
+                            <span id="statusText">CERRADO AHORA</span>
+                        </div>
+                    </div>
+
+                    <ul class="schedule-list">
+                        <li>
+                            <span class="day">Lunes a Viernes</span>
+                            <span class="hours">
+                                07:00 - 11:00 hrs <br>
+                                15:00 - 22:00 hrs
+                            </span>
+                        </li>
+                        <li>
+                            <span class="day">Sábado</span>
+                            <span class="hours">10:00 - 16:00 hrs (Continuado)</span>
+                        </li>
+                        <li>
+                            <span class="day">Domingos y Feriados</span>
+                            <span class="hours text-muted">Cerrado</span>
+                        </li>
+                    </ul>
+
+                    <div class="contact-details">
+                        <p><i class="fa-solid fa-location-dot text-blue"></i> Ernesto Riquelme 8, Piso 2, La Cisterna, Santiago.</p>
+                        <p class="references-text"><i class="fa-solid fa-circle-info text-magenta"></i> A pasos de Metro El Bosque, al lado de la farmacia y frente a Líder.</p>
+                    </div>
+                </div>
+
+                <!-- Mapa y Enlace -->
+                <div class="contacto-map glass">
+                    <div class="map-overlay">
+                        <a href="https://maps.app.goo.gl/q6EcVovHPvufX3iP7" target="_blank" class="btn btn-primary btn-blue">
+                            Ver en Google Maps <i class="fa-solid fa-map-location-dot"></i>
+                        </a>
+                    </div>
+                    <!-- Mock Map Background using CSS styled image or iframe if available -->
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3324.96024844331!2d-70.66597952336338!3d-33.55439490351786!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x9662db1db9a28bc3%3A0xe510c410b0a8809e!2sErnesto%20Riquelme%208%2C%207990508%20La%20Cisterna%2C%20Regi%C3%B3n%20Metropolitana!5e0!3m2!1ses!2scl!4v1717550000000!5m2!1ses!2scl" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <div class="footer-brand">
+                <img src="assets/logos/fetchedLogo11435457541354705895.png" alt="Iron Wolf Logo" class="footer-logo">
+                <h3>IRON <span class="highlight">WOLF</span></h3>
+                <p>Tu meta es básica para cumplir cualquier sueño. Te damos el mapa, tú conquistas.</p>
+            </div>
+            
+            <div class="footer-social">
+                <a href="https://www.youtube.com/watch?v=p_PHt8xVgkk&t=16s" target="_blank" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+                <a href="https://maps.app.goo.gl/q6EcVovHPvufX3iP7" target="_blank" aria-label="Google Maps"><i class="fa-solid fa-map-pin"></i></a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Gimnasio Iron Wolf. Todos los derechos reservados. Desarrollado por Victor Yanac.</p>
+        </div>
+    </footer>
+
+    <!-- Custom Script -->
+    <script src="app.js"></script>
+</body>
+</html>
